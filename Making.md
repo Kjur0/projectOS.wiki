@@ -40,8 +40,8 @@ To install you will need to `chmod +x ` the installer and then run it in `sudo` 
 1. Must install to `usr/bin/watcom`
 2. Must be `Selective install`
 3. Must:
-* `Include 16-bit compilers: ` Please select all the compilers
-* `Host operating system: ` Please choose: `Linux x64 64-bit (experimental)`
+  * `Include 16-bit compilers: ` Please select all the compilers
+  * `Host operating system: ` Please choose: `Linux x64 64-bit (experimental)`
 
 If you install Open Watcom without needed components it will not compile
 
