@@ -1,0 +1,5 @@
+# Welcome to the projectOS wiki!
+
+If you want to try this OS just download newest release and use it in any VM software, eventually you can try using [QEMU](https://www.qemu.org/) for quick emulation...
+
+Currently it isn't much of an operating system, more like basic bootloader, but hey it's still WIP.
