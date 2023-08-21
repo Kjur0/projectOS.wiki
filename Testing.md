@@ -2,7 +2,7 @@
 
 To emulate I recommend using [QEMU](http://qemu.org/)
 
-## Instalation
+## Configuration
 
 Just install `qemu-system`
 
