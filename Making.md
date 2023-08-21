@@ -35,6 +35,7 @@ You will need:
 ### Open Watcom
 
 Please install [THIS EXACT Open Watcom v2 Fork build](https://github.com/open-watcom/open-watcom-v2/releases/tag/Current-build)
+
 To install you will need to `chmod +x ` the installer and then run it in `sudo` mode. Make sure to choose this settings:
 1. Must install to `usr/bin/watcom`
 2. Must be `Selective install`
