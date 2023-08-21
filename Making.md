@@ -2,7 +2,7 @@
 
 The easiest way to make the file is though Make.
 
-Just make sure you have all essential components (see [Dependencies](#Dependencies)) and run simple command:
+Just make sure you have all essential components (see [Dependencies](#dependencies)) and run simple command:
 ```bash
 make all
 ```
