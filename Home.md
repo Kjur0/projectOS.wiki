@@ -4,4 +4,4 @@ If you want to try this OS just download newest release and use it in any VM sof
 
 To get the newest version you will have to make the file yourself. (see [Making](Making) for more info)
 
-Currently it isn't much of an operating system, more like basic bootloader, but hey it's still WIP.
+Currently it isn't much of an operating system, more like basic kernel, but hey it's still WIP.
