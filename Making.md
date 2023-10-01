@@ -27,7 +27,7 @@ Additionally, you can enter `src` directory to make specific parts (just go to f
 Please use any Debian/Ubuntu based linux (you can use `WSL` if you're on Windows)
 
 You will need:
-* [Make](https://www.gnu.org/software/make/)
-* [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`)
+* [Make](https://www.gnu.org/software/make/) (part of `build-essential`)
 * [NASM](http://nasm.us/) for all assembly files (`.asm`)
+* [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`) (part of `build-essential`)
 * _projectOS toolchain_ (should build itself on first run of `make`, it's `binutils` & `gcc cross` for `i686-elf`)
