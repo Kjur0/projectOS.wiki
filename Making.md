@@ -28,21 +28,6 @@ Please use any Debian/Ubuntu based linux (you can use `WSL` if you're on Windows
 
 You will need:
 * [Make](https://www.gnu.org/software/make/)
+* [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`)
 * [NASM](http://nasm.us/) for all assembly files (`.asm`)
-* [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` inside `tools`)
-* [Open Watcom Copiler & Linker](https://open-watcom.github.io/) for compiling and linking system from C (`.c`&`.h`&`.lnk` inside `src`)
-
-### Open Watcom
-
-Please install [THIS EXACT Open Watcom v2 Fork build](https://github.com/open-watcom/open-watcom-v2/releases/tag/Current-build)
-
-To install you will need to `chmod +x ` the installer and then run it in `sudo` mode. Make sure to choose this settings:
-1. Must install to `usr/bin/watcom`
-2. Must be `Selective install`
-3. Must:
-  * `Include 16-bit compilers: ` Please select all the compilers
-  * `Host operating system: ` Please choose: `Linux x64 64-bit (experimental)`
-
-If you install Open Watcom without needed components it will not compile
-
-
+* _projectOS toolchain_ (should build itself on first run of `make`, it's `binutils` & `gcc cross` for `i686-elf`)
