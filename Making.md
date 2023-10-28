@@ -25,10 +25,7 @@ Please use any Debian/Ubuntu based linux (you can use `WSL` if you're on Windows
 You will need:
 * [Make](https://www.gnu.org/software/make/) (part of `build-essential`)
 * [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`) (part of `build-essential`)
-* [bison](https://www.gnu.org/software/bison/) for parsing C (`.c` & `.h`) (for _projectOS toolchain_)
-* [flex](https://github.com/westes/flex) for lexical analysis (for _projectOS toolchain_)
-* [libgmp3](https://gmplib.org/), [libmpc](https://www.multiprecision.org/mpc/), [libmpfr](https://www.mpfr.org/) are additional libraries for C (`.c` & `.h`) (for _projectOS toolchain_)
-* [texinfo](https://www.gnu.org/software/texinfo/) for creating documentation (for _projectOS toolchain_)
+* [libgmp3](https://gmplib.org/), [libmpc](https://www.multiprecision.org/mpc/), [libmpfr](https://www.mpfr.org/) are additional libraries for C (`.c` & `.h`)
 * [NASM](http://nasm.us/) for all assembly files (`.asm` & `.inc`)
 * [mtools](https://www.gnu.org/software/mtools/manual/mtools.html) for manipulating `.img` file
 * [_projectOS toolchain_](#toolchain) is a special set of tools for compiling C (`.c` & `.h`)
@@ -36,7 +33,7 @@ You will need:
 #### Dependency install command
 
 ```bash
-sudo apt install build-essential bison flex libgmp3-dev libmpc-dev libmpfr-dev texinfo nasm mtools
+sudo apt install build-essential libgmp3-dev libmpc-dev libmpfr-dev nasm mtools
 ```
 
 ### Toolchain
@@ -57,8 +54,18 @@ _projectOS toolchain_ is a special set of tools, compilers, headers and utilitie
     * `disable-nls`
     * `without-headers`
 
+#### Toolchain dependencies
+
+* [Make](https://www.gnu.org/software/make/) (part of `build-essential`)
+* [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`) (part of `build-essential`)
+* [bison](https://www.gnu.org/software/bison/) for parsing C (`.c` & `.h`)
+* [flex](https://github.com/westes/flex) for lexical analysis
+* [libgmp3](https://gmplib.org/), [libmpc](https://www.multiprecision.org/mpc/), [libmpfr](https://www.mpfr.org/) are additional libraries for C (`.c` & `.h`)
+* [texinfo](https://www.gnu.org/software/texinfo/) for creating documentation
+
 #### Toolchain deploy command
 
 ```bash
+sudo apt install build-essential bison flex libgmp3-dev libmpc-dev libmpfr-dev texinfo
 make toolchain
 ```
