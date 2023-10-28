@@ -4,7 +4,7 @@ The easiest way to make the file is though Make.
 
 Just make sure you have all essential components (see [Dependencies](#dependencies)) and run simple command:
 ```bash
-make all
+make -s floppy_image
 ```
 
 # Options
@@ -18,16 +18,47 @@ All make options are:
 * `always` - makes working environment (creates folders)
 * `tools_fat` - makes tools related to FAT filesystem
 
-Additionally, you can enter `src` directory to make specific parts (just go to folder with specific part):
-* `all` - makes specifical part
-* `clean` - deletes specific part component file (`.bin`) from `build` folder
-
 # Dependencies
 
 Please use any Debian/Ubuntu based linux (you can use `WSL` if you're on Windows)
 
 You will need:
 * [Make](https://www.gnu.org/software/make/) (part of `build-essential`)
-* [NASM](http://nasm.us/) for all assembly files (`.asm`)
 * [GCC](https://gcc.gnu.org/) for compiling tools from C (`.c` & `.h`) (part of `build-essential`)
-* _projectOS toolchain_ (should build itself on first run of `make`, it's `binutils` & `gcc cross` for `i686-elf`)
+* [bison](https://www.gnu.org/software/bison/) for parsing C (`.c` & `.h`) (for _projectOS toolchain_)
+* [flex](https://github.com/westes/flex) for lexical analysis (for _projectOS toolchain_)
+* [libgmp3](https://gmplib.org/), [libmpc](https://www.multiprecision.org/mpc/), [libmpfr](https://www.mpfr.org/) are additional libraries for C (`.c` & `.h`) (for _projectOS toolchain_)
+* [texinfo](https://www.gnu.org/software/texinfo/) for creating documentation (for _projectOS toolchain_)
+* [NASM](http://nasm.us/) for all assembly files (`.asm` & `.inc`)
+* [mtools](https://www.gnu.org/software/mtools/manual/mtools.html) for manipulating `.img` file
+* [_projectOS toolchain_](#toolchain) is a special set of tools for compiling C (`.c` & `.h`)
+
+#### Dependency install command
+
+```bash
+sudo apt install build-essential bison flex libgmp3-dev libmpc-dev libmpfr-dev texinfo nasm mtools
+```
+
+### Toolchain
+
+_projectOS toolchain_ is a special set of tools, compilers, headers and utilities that allow compiling C (`.c` & `.h`) and making `.bin` files targeting `elf-i686` with full support for **`projectOS`**
+
+#### Tools:
+
+* [Binutils](https://www.gnu.org/software/binutils/)
+  * using version: `2.41`
+  * additional settings:
+    * `with-sysroot`
+    * `disable-nls`
+* [GCC](https://gcc.gnu.org/) Cross Compiler for **`projectOS`**
+  * using version: `13.2.0`
+  * languages: `C`,`C++`
+  * additional settings:
+    * `disable-nls`
+    * `without-headers`
+
+#### Toolchain deploy command
+
+```bash
+make toolchain
+```
