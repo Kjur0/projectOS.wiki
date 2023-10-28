@@ -38,7 +38,7 @@ sudo apt install build-essential libgmp3-dev libmpc-dev libmpfr-dev nasm mtools
 
 ### Toolchain
 
-_projectOS toolchain_ is a special set of tools, compilers, headers and utilities that allow compiling C (`.c` & `.h`) and making `.bin` files targeting `elf-i686` with full support for **`projectOS`**
+_projectOS toolchain_ is a special set of tools, compilers, headers and utilities that allow compiling C (`.c` & `.h`) and making `.bin` files targeting `i686-elf` with full support for **`projectOS`**
 
 #### Tools:
 
