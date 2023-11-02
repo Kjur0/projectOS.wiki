@@ -58,7 +58,6 @@ _`projectOS toolchain`_ is a special set of tools, compilers, headers and utilit
 Just run (it may take some time):
 
 ```bash
-sudo apt install build-essential -y
 sudo apt build-dep gcc-12 -y
 make toolchain
 ```
@@ -76,7 +75,6 @@ make clean-toolchain-all
 sudo apt remove build-essential -y
 sudo apt build-dep gcc-12 -y
 sudo apt autoremove -y
-audo apt install build-essential -y
 make toolchain
 ```
 
@@ -99,7 +97,6 @@ make clean-toolchain-all
 sudo apt remove build-essential -y
 sudo apt build-dep gcc-10 -y
 sudo apt autoremove -y
-sudo apt install build-essential -y
 make toolchain
 ```
 
