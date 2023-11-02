@@ -74,8 +74,9 @@ And if you used manual deployment please run this instead:
 ```bash
 make clean-toolchain-all
 sudo apt remove build-essential -y
-sudo apt install build-essential -y
 sudo apt build-dep gcc-12 -y
+sudo apt autoremove -y
+audo apt install build-essential -y
 make toolchain
 ```
 
@@ -95,7 +96,10 @@ ld --version
 3. Cleanup after your previous attempt, install dependencies for install, and finally make you toolchain.
 ```bash
 make clean-toolchain-all
+sudo apt remove build-essential -y
 sudo apt build-dep gcc-10 -y
+sudo apt autoremove -y
+sudo apt install build-essential -y
 make toolchain
 ```
 
@@ -137,4 +141,5 @@ If you've deployed toolchain previously, please run this command before:
 ```bash
 rm -rf toolchain
 sudo apt remove build-essential -y
+sudo apt autoremove -y
 ```
