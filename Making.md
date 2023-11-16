@@ -32,7 +32,7 @@ You will need:
 #### Dependency install command
 
 ```bash
-sudo apt install build-essential nasm mtools -y
+apt install build-essential nasm mtools -y
 ```
 
 ### Toolchain
@@ -58,7 +58,7 @@ _`projectOS toolchain`_ is a special set of tools, compilers, headers and utilit
 Just run (it may take some time):
 
 ```bash
-sudo apt build-dep gcc-12 -y
+apt build-dep gcc-12 -y
 make toolchain
 ```
 
@@ -72,9 +72,9 @@ And if you used manual deployment please run this instead:
 
 ```bash
 make clean-toolchain-all
-sudo apt remove build-essential -y
-sudo apt build-dep gcc-12 -y
-sudo apt autoremove -y
+apt remove build-essential -y
+apt build-dep gcc-12 -y
+apt autoremove -y
 make toolchain
 ```
 
@@ -84,7 +84,7 @@ If you encounter any errors during deploying _`projectOS toolchain`_ follow thes
 
 1. Install `build-essential` package and check what versions of tools have native support for your OS.
 ```bash
-sudo apt install build-essential wget -y
+apt install build-essential wget -y
 gcc --version
 ld --version
 ```
@@ -94,9 +94,9 @@ ld --version
 3. Cleanup after your previous attempt, install dependencies for install, and finally make you toolchain.
 ```bash
 make clean-toolchain-all
-sudo apt remove build-essential -y
-sudo apt build-dep gcc-10 -y
-sudo apt autoremove -y
+apt remove build-essential -y
+apt build-dep gcc-10 -y
+apt autoremove -y
 make toolchain
 ```
 
@@ -112,8 +112,8 @@ Please remember to change `{}` brackets into what they ask you (it may take some
 ```bash
 mkdir toolchain
 cd toolchain
-sudo apt install build-essential wget -y
-sudo apt build-dep gcc-12 -y
+apt install build-essential wget -y
+apt build-dep gcc-12 -y
 wget {GCC link}
 wget {BINUTILS link}
 tar -xf {GCC tar.gz}
@@ -137,6 +137,6 @@ If you've deployed toolchain previously, please run this command before:
 
 ```bash
 rm -rf toolchain
-sudo apt remove build-essential -y
-sudo apt autoremove -y
+apt remove build-essential -y
+apt autoremove -y
 ```
